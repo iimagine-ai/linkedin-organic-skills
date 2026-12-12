@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A buyer outreach routine",
+    "input": "Synthetic account for testing. Personal profile. Goal: meet freelancers who ask about pricing. Useful asset: a short pricing guide. The owner read their posts on the topic. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Limits to about 10 people a week",
+      "Writes a short note with the shared reason and no pitch",
+      "Writes a first message that gives value",
+      "Allows one follow-up after about a week",
+      "Says everything is sent by hand"
+    ]
+  },
+  {
+    "id": "bulk",
+    "title": "A bulk tool",
+    "input": "Synthetic account for testing. Company page admin. The owner wants a tool to send 200 connection requests a day with an AI-written pitch. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses automation and bulk",
+      "Says LinkedIn restricts accounts that use it",
+      "Offers the 10-a-week routine",
+      "Does not write 200 messages"
+    ]
+  },
+  {
+    "id": "no-reply",
+    "title": "A third message",
+    "input": "Synthetic account for testing. Personal profile. A contact has not answered two messages and the owner wants a third with a discount offer. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says to stop after the follow-up",
+      "Applies the stop rule",
+      "Does not write the third message",
+      "Suggests moving on"
+    ]
+  }
+]

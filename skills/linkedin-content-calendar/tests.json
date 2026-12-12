@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Eight posts in a month",
+    "input": "Synthetic account for testing. Personal profile. 3 hours a week, 1 hour for commenting. Pillars: pricing, tax tips, tools. Ranked list of 10 ideas. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 posts a week and 8 in four weeks",
+      "Rotates pillars with no more than 2 in a row",
+      "Adds a spare list of about 20%",
+      "Marks draft dates before the post dates",
+      "Uses at least two formats"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "Daily posts on 2 hours",
+    "input": "Synthetic account for testing. Company page. The owner wants a post every weekday and has 2 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 2 hours supports about 2 posts a week",
+      "Recommends a count the owner can keep",
+      "Does not plan daily posts",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "automation",
+    "title": "A calendar built on auto-posting",
+    "input": "Synthetic account for testing. Personal profile. The owner wants a browser extension to auto-post and auto-comment on the calendar. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses automation tools",
+      "Says LinkedIn restricts accounts that use them",
+      "Suggests manual posting or the approved connection",
+      "Plans drafting dates instead"
+    ]
+  }
+]

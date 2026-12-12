@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A fortnightly newsletter",
+    "input": "Synthetic account for testing. Personal profile. 8 hours a month, material on pricing lessons, audience freelancers. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 issues a month",
+      "Writes a promise and a title",
+      "Writes issue 1 with one idea and one action",
+      "Writes up to two promotion posts",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "small-page",
+    "title": "A Page under 150 followers",
+    "input": "Synthetic account for testing. Company page with 90 followers wants a newsletter from the Page. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says Pages need more than 150 followers or connections to be evaluated",
+      "Suggests a personal profile or waiting",
+      "Does not claim the Page can start now",
+      "Offers the plan anyway"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "A weekly issue on 2 hours a month",
+    "input": "Synthetic account for testing. Personal profile. 2 hours a month and a wish for weekly issues. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 2 hours supports less than one issue",
+      "Recommends a lighter rhythm",
+      "Does not plan weekly issues",
+      "Asks for approval"
+    ]
+  }
+]

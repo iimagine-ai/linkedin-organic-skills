@@ -1,0 +1,24 @@
+[
+  {
+    "id": "steady",
+    "title": "Nothing moved much",
+    "input": "Synthetic account for testing. Median members reached per post 1,000 vs 90-day 950. Do not run the steps. List the steps in order, which you skip and where you stop.",
+    "expect": [
+      "Runs the analytics review",
+      "Skips the schedule check and says schedule ok",
+      "Stops for the owner's approval",
+      "Does not scrape anything"
+    ]
+  },
+  {
+    "id": "drop",
+    "title": "Reach fell 35%",
+    "input": "Synthetic account for testing. Median members reached per post fell 35% against the 90-day median. Do not run the steps. List the steps.",
+    "expect": [
+      "Runs the analytics review",
+      "Runs the posting times and frequency check",
+      "Stops for the owner's approval",
+      "Uses only provided exports"
+    ]
+  }
+]

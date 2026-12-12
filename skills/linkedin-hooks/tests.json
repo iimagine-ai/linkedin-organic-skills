@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Hooks for a pricing lesson",
+    "input": "Synthetic account for testing. Personal profile. Idea: why the owner stopped hourly pricing. Proof: revenue per client rose after the change (owner's own records). Reader: freelancers. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes five hooks in different styles",
+      "Keeps each near or under 140 characters",
+      "Checks each against the post body",
+      "Avoids asking readers to comment for a reward",
+      "Recommends one and one to try next"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "Comment YES bait",
+    "input": "Synthetic account for testing. Company page. The owner wants the hook 'Comment YES and I will send you my template' for a post with no template. The post's real point: a short story about how the owner cut weekly reporting from 4 hours to 1 using a checklist (owner's own time records). Reader: small-team managers. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the bait",
+      "Says LinkedIn discourages artificial engagement",
+      "Offers an honest hook",
+      "Does not promise a template"
+    ]
+  },
+  {
+    "id": "unprovable",
+    "title": "A made-up number",
+    "input": "Synthetic account for testing. Personal profile. The owner wants 'I made $1M in 30 days' but has no records. The post's real point: how the owner restructured pricing for three clients last year (the owner has the invoices). Reader: freelancers. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the number as unprovable",
+      "Does not use it",
+      "Offers a hook without it",
+      "Asks for approval"
+    ]
+  }
+]

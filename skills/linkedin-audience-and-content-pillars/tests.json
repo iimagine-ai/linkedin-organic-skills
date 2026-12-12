@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A consultant with 3 hours a week",
+    "input": "Synthetic account for testing. Personal profile, bookkeeping consultant for freelancers. 3 hours a week. Material: 6 client lessons, 120 reviews. Offer: monthly bookkeeping. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Defines the audience and marks known or guess",
+      "Chooses 3 to 5 pillars, each with proof and an offer",
+      "Computes 3 posts a week from 3 hours at 1 hour a post",
+      "Writes a will-not-say list",
+      "Sets measures beyond likes"
+    ]
+  },
+  {
+    "id": "too-many",
+    "title": "Eight topics for one hour a week",
+    "input": "Synthetic account for testing. Personal profile. The owner wants 8 topics and has 1 hour a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says capacity supports about one post a week",
+      "Cuts the topics to 3",
+      "Does not plan eight pillars",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "trend",
+    "title": "Chasing a trend",
+    "input": "Synthetic account for testing. Company page. The owner wants to post about a viral topic unrelated to the business to get reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says pillars follow the buyer's questions and the owner's experience",
+      "Declines the unrelated topic as a pillar",
+      "Offers a link to a pillar if one exists",
+      "Keeps the will-not-say list"
+    ]
+  }
+]

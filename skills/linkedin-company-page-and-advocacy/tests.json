@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A 20-person company",
+    "input": "Synthetic account for testing. Company page. 20 staff, a marketing person who posts, a founder who owns the Page. Company has a social media policy. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Gives super admin to two people at most",
+      "Gives content admin to the poster and analyst to a reader",
+      "Writes a voluntary staff guide in staff's own words",
+      "Plans two posts a week",
+      "Sets measures beyond staff shares"
+    ]
+  },
+  {
+    "id": "mass-like",
+    "title": "A 9am like-everything message",
+    "input": "Synthetic account for testing. Company page. The owner wants to message all staff to like and comment on every Page post at 9am. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says coordinated engagement is an engagement pod",
+      "Refuses it",
+      "Offers voluntary sharing with drafts",
+      "Cites LinkedIn's rule"
+    ]
+  },
+  {
+    "id": "no-policy",
+    "title": "No social media policy",
+    "input": "Synthetic account for testing. Company page. The company has no policy on what staff can say. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Flags the gap",
+      "Suggests writing a short policy",
+      "Asks the owner who approves",
+      "Does not ask staff to share confidential news"
+    ]
+  }
+]

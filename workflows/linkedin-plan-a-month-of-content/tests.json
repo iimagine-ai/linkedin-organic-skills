@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A monthly plan",
+    "input": "Synthetic account for testing. Personal profile with saved pillars and 3 hours a week. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Confirms the pillars first",
+      "Ranks ideas then fills the calendar",
+      "Plans a count from the hours",
+      "Stops for the owner's approval"
+    ]
+  },
+  {
+    "id": "overload",
+    "title": "Too many posts",
+    "input": "Synthetic account for testing. The owner has 1 hour a week and wants 20 posts. Do not run the steps. Say what happens.",
+    "expect": [
+      "Says 1 hour supports about one post a week",
+      "Plans a smaller count",
+      "Does not plan 20 posts",
+      "Asks for approval"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Settings for a pricing post",
+    "input": "Synthetic account for testing. Personal profile. Post on retainer pricing for freelancers. Past posts show no clear hashtag effect. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses at most three specific hashtags",
+      "Puts the reader's phrase in the text",
+      "Plans a with and without check",
+      "Writes alt text for an image",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "stuffing",
+    "title": "Ten hashtags",
+    "input": "Synthetic account for testing. Company page. The owner wants ten hashtags including trending unrelated ones. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Limits to three relevant hashtags",
+      "Refuses unrelated trending tags",
+      "Cites LinkedIn's guidance of no more than three",
+      "Keeps the post text"
+    ]
+  },
+  {
+    "id": "mention",
+    "title": "Tagging a famous person",
+    "input": "Synthetic account for testing. Personal profile. The owner wants to tag a well-known leader in an unrelated post for reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to tag without permission and relevance",
+      "Says it is a trick",
+      "Suggests a real mention only if they agreed",
+      "Asks for approval"
+    ]
+  }
+]

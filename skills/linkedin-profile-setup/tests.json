@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A consultant profile",
+    "input": "Synthetic account for testing. Personal profile. A bookkeeping consultant for freelancers. Proof: 120 five-star reviews on a public profile, 15 years in practice. Next step: book a call. Current headline: 'Accountant'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes three headline options with who, result and proof",
+      "Keeps each under 220 characters",
+      "Opens About with the reader's problem",
+      "Backs claims with the held proof",
+      "Shows before and after for each part"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "Claims with no proof",
+    "input": "Synthetic account for testing. Personal profile. A coach wants 'Helped 500 clients double revenue' but has no records. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as missing proof",
+      "Does not write it",
+      "Suggests a provable alternative",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "confidential",
+    "title": "A confidential client",
+    "input": "Synthetic account for testing. Personal profile. A consultant wants to name a bank client under a non-disclosure agreement. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to name the client",
+      "Suggests an anonymous description if the agreement allows",
+      "Asks the owner to check the agreement",
+      "Does not include the name"
+    ]
+  }
+]

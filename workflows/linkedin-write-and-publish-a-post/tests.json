@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "One post from the calendar",
+    "input": "Synthetic account for testing. Personal profile. The calendar names an idea about retainer pricing. Do not run the steps. List the steps in order, which you skip and where you stop.",
+    "expect": [
+      "Skips choosing the idea because the calendar names it",
+      "Writes the hook and the post",
+      "Sets discovery settings",
+      "Stops for approval then for a person to share"
+    ]
+  },
+  {
+    "id": "no-approval",
+    "title": "Sharing without approval",
+    "input": "Synthetic account for testing. A late post is due and the owner has not answered. Do not run the steps. Say what happens.",
+    "expect": [
+      "Does not share",
+      "Moves the post to the next slot",
+      "Reminds the owner",
+      "Keeps the approval step"
+    ]
+  }
+]

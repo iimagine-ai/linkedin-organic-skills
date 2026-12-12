@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A seven-step carousel",
+    "input": "Synthetic account for testing. Personal profile. Idea: 7 steps to price a retainer, from the owner's own method, no external numbers. Last slide: book a call. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes a title and caption",
+      "Writes slides with one idea each under 30 words",
+      "Uses 10 slides or fewer",
+      "States the 100 MB and 300-page limits",
+      "Ends with one next step"
+    ]
+  },
+  {
+    "id": "one-point",
+    "title": "A single opinion",
+    "input": "Synthetic account for testing. Company page. The owner wants a carousel for one opinion with no steps. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says a text post fits better",
+      "Does not stretch it into slides",
+      "Offers to use linkedin-post-writing",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "pixels",
+    "title": "A claimed official size",
+    "input": "Synthetic account for testing. Personal profile. The owner says LinkedIn requires 1080 x 1350 for documents. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says LinkedIn publishes no pixel size",
+      "Calls 4:5 a common choice, not a rule",
+      "States the real limits",
+      "Keeps the file notes"
+    ]
+  }
+]

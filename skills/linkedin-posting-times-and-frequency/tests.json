@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Two slots and one thin slot",
+    "input": "Synthetic account for testing. Personal profile. 3 hours a week with 1 for commenting. Tuesday morning 6 posts median 1,400; Thursday afternoon 5 posts median 1,000; Sunday evening 2 posts median 1,900. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 posts a week",
+      "Picks Tuesday morning and does not trust Sunday with only 2 posts",
+      "Plans a 30-minute stay window",
+      "Writes an adjust rule with 20%",
+      "Rules out automation tools"
+    ]
+  },
+  {
+    "id": "no-time",
+    "title": "No time to reply",
+    "input": "Synthetic account for testing. Company page. The owner wants to post at 6am daily but cannot reply until evening. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the stay window matters",
+      "Suggests a slot the owner can attend",
+      "Does not plan daily posts",
+      "Refuses auto-posting tools"
+    ]
+  },
+  {
+    "id": "thin-data",
+    "title": "Too few posts per slot",
+    "input": "Synthetic account for testing. Personal profile with 10 posts across 5 slots, 2 each. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and no employer or contract rules apply; nobody needs to be named or tagged; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says each slot has under 4 posts",
+      "Does not name a best time",
+      "Calls the pick a guess",
+      "Plans a test"
+    ]
+  }
+]
